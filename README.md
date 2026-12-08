@@ -19,7 +19,7 @@ Kubernetes troubleshooting often starts with reading nested `kubectl get pod -o 
 Requires Python 3.11+ and Git.
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/k8s-doctor.git
+git clone https://github.com/yelasani/k8s-doctor.git
 cd k8s-doctor
 py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
