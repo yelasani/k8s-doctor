@@ -1,0 +1,24 @@
+{
+  "apiVersion": "v1",
+  "kind": "Pod",
+  "metadata": {
+    "name": "registry-api",
+    "namespace": "production"
+  },
+  "status": {
+    "phase": "Pending",
+    "containerStatuses": [
+      {
+        "name": "registry-api",
+        "ready": false,
+        "restartCount": 0,
+        "state": {
+          "waiting": {
+            "reason": "ErrImagePull",
+            "message": "Failed to pull image"
+          }
+        }
+      }
+    ]
+  }
+}

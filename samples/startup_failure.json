@@ -1,0 +1,24 @@
+{
+  "apiVersion": "v1",
+  "kind": "Pod",
+  "metadata": {
+    "name": "config-api",
+    "namespace": "production"
+  },
+  "status": {
+    "phase": "Pending",
+    "containerStatuses": [
+      {
+        "name": "config-api",
+        "ready": false,
+        "restartCount": 0,
+        "state": {
+          "waiting": {
+            "reason": "CreateContainerConfigError",
+            "message": "configmap not found"
+          }
+        }
+      }
+    ]
+  }
+}
